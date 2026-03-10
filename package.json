@@ -1,0 +1,17 @@
+{
+  "name": "ming-dynasty-court",
+  "version": "1.0.0",
+  "description": "明朝官场斗争卡牌游戏 - 基于《大明王朝1566》",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.60.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
